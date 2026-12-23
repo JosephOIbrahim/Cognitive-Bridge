@@ -208,7 +208,9 @@ inside the `mcpServers` block:
 ```
 
 Your projects are saved in `~/.cognitive_bridge/projects`. To use another
-folder, set `CB_DB_DIR` to its full path. A `~` isn't expanded there.
+folder, set `CB_DB_DIR` to its full path. A `~` isn't expanded there. If you followed an older
+version of this guide, your projects may be in a folder named `~` inside the folder
+Claude started from. Back it up, then point `CB_DB_DIR` at its full path.
 
 **Windows note:** If `python` is not in your PATH, use the full path:
 ```json

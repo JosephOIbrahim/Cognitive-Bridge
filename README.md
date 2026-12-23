@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-# A notebook Claude can't lose.
+# A project notebook that catches contradictions.
 
 Claude writes down what it knows about your project. When a new claim clashes with an old one, you hear about it.
 
@@ -32,15 +32,18 @@ Claude writes down what it knows about your project. When a new claim clashes wi
 ```bash
 git clone https://github.com/JosephOIbrahim/Cognitive-Bridge.git
 cd Cognitive-Bridge
-python -m venv .venv
+python3 -m venv .venv
 ```
+
+On Windows, use `python` in place of `python3`.
 
 <br>
 
 **Turn on the environment.** Use the line for your system.
 
 ```bash
-.venv\Scripts\activate       # Windows
+.venv\Scripts\activate       # Windows, PowerShell or Command Prompt
+source .venv/Scripts/activate    # Windows, Git Bash
 source .venv/bin/activate    # Mac and Linux
 ```
 
@@ -70,7 +73,7 @@ python -c "import sys; print(sys.executable)"
 **Claude Code**
 
 ```bash
-claude mcp add --scope user cognitive-bridge -- FULL_PATH -m cognitive_bridge.server
+claude mcp add --scope user cognitive-bridge -- "FULL_PATH" -m cognitive_bridge.server
 ```
 
 <br>
@@ -139,8 +142,8 @@ flowchart TD
 |:---|:---|
 | **An import error** | Turn on the environment, then run `pip install -e .` again |
 | **No `cb_` tools in Claude** | Check the full path to Python, then restart Claude |
-| **Your data in a folder named `~`** | `CB_DB_DIR` needs a full path. It doesn't understand `~` |
-| **Similar claims aren't matched** | Run `pip install -e ".[semantic]"`. It adds a language model of about 90 MB |
+| **Your data in a folder named `~`** | An older guide set `CB_DB_DIR` to a path with `~`, which isn't understood. Back up that folder, then set `CB_DB_DIR` to its full path |
+| **Similar claims aren't matched** | Run `pip install -e ".[semantic]"`. It adds a language model of about 90 MB. Restart Claude, then ask it to turn on `cross_path_detection` |
 
 <br>
 
@@ -181,4 +184,4 @@ python examples/mongodb_scenario.py
 
 ### License
 
-MIT.
+**MIT.** There is no license file in the repo yet.
