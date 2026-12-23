@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1782913518667,
+  "lastUpdate": 1798050623085,
   "repoUrl": "https://github.com/JosephOIbrahim/Cognitive-Bridge",
   "entries": {
     "Cognitive Bridge engine benchmarks": [
@@ -368,6 +368,100 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.00007665310790172366",
             "extra": "mean: 2.343461255813667 msec\nrounds: 344"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "6024731+JosephOIbrahim@users.noreply.github.com",
+            "name": "Joseph Ibrahim",
+            "username": "JosephOIbrahim"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "bdcdf2fe93f792d5beaee5e4d80e6ce2d86775b8",
+          "message": "Merge pull request #5 from JosephOIbrahim/docs/readme-redesign\n\ndocs: make the README easy to scan",
+          "timestamp": "2026-12-23T13:29:38-05:00",
+          "tree_id": "4156318e4fb2e9b1dc284e706c3021dc578ea356",
+          "url": "https://github.com/JosephOIbrahim/Cognitive-Bridge/commit/bdcdf2fe93f792d5beaee5e4d80e6ce2d86775b8"
+        },
+        "date": 1798050622321,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_bench_engine.py::test_resolve_50",
+            "value": 13497.226800498192,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000004935081497445678",
+            "extra": "mean: 74.0892936586862 usec\nrounds: 6024"
+          },
+          {
+            "name": "benchmarks/test_bench_engine.py::test_resolve_100",
+            "value": 6708.403021179186,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000053109517851290476",
+            "extra": "mean: 149.0667744384002 usec\nrounds: 3294"
+          },
+          {
+            "name": "benchmarks/test_bench_engine.py::test_resolve_500",
+            "value": 864.7974448118226,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0021036443950220615",
+            "extra": "mean: 1.1563401418439634 msec\nrounds: 705"
+          },
+          {
+            "name": "benchmarks/test_bench_engine.py::test_resolve_shadow_stacks_100x3",
+            "value": 3534.911122895648,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000011996106679814019",
+            "extra": "mean: 282.89254389537314 usec\nrounds: 2449"
+          },
+          {
+            "name": "benchmarks/test_bench_engine.py::test_structural_detection_500",
+            "value": 20989.293100509705,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000008133307090746935",
+            "extra": "mean: 47.6433386875576 usec\nrounds: 13136"
+          },
+          {
+            "name": "benchmarks/test_bench_engine.py::test_cascade_50_dependents",
+            "value": 1793.9538516876848,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00006339006289475372",
+            "extra": "mean: 557.4279399992577 usec\nrounds: 50"
+          },
+          {
+            "name": "benchmarks/test_bench_engine.py::test_trust_500_conflicts_50_paths",
+            "value": 4615.303610701258,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000020906447932308496",
+            "extra": "mean: 216.67046945326706 usec\nrounds: 3421"
+          },
+          {
+            "name": "benchmarks/test_bench_engine.py::test_red_team_200_locals",
+            "value": 3858.9877615643786,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00000862283598349719",
+            "extra": "mean: 259.13531262265894 usec\nrounds: 3058"
+          },
+          {
+            "name": "benchmarks/test_bench_engine.py::test_usda_export_100",
+            "value": 156.4899659915792,
+            "unit": "iter/sec",
+            "range": "stddev: 0.03610054665036614",
+            "extra": "mean: 6.390186065052953 msec\nrounds: 1322"
+          },
+          {
+            "name": "benchmarks/test_bench_engine.py::test_usda_resolve_via_text_100",
+            "value": 614.5390826290503,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00016356266928548515",
+            "extra": "mean: 1.6272358069106283 msec\nrounds: 492"
           }
         ]
       }
